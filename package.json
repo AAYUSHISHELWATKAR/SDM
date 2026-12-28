@@ -1,0 +1,29 @@
+{
+  "name": "innovesta",
+  "version": "1.0.0",
+  "description": "INNOVESTA — Modern Minimalist Clothing & Apparel E-Commerce Web Application",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "innovesta",
+    "clothing",
+    "fashion",
+    "ecommerce",
+    "nodejs",
+    "sqlite",
+    "tailwind"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "compression": "^1.8.0",
+    "express": "^4.21.2",
+    "helmet": "^8.1.0",
+    "sqlite3": "^5.1.7"
+  }
+}

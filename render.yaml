@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: innovesta
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: SITE_URL
+        value: https://innovesta.onrender.com
+      - key: DB_PATH
+        value: ./data/innovesta.sqlite
